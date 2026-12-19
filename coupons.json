@@ -1,0 +1,469 @@
+{
+ "generated_at": "2026-12-19T12:01:50Z",
+ "stores": [
+  {
+   "name": "Mercado Livre",
+   "aliases": [
+    "meli",
+    "mercadolivre",
+    "ml"
+   ],
+   "url": "https://www.mercadolivre.com.br/",
+   "checked_at": "2026-12-19T11:51:54Z",
+   "error": null,
+   "coupons": [
+    {
+     "text": "MELICUPONOMIA",
+     "source": "agregador",
+     "seen_at": "2026-12-19T11:54:39Z"
+    }
+   ]
+  },
+  {
+   "name": "Shopee",
+   "aliases": [
+    "shopee"
+   ],
+   "url": "https://shopee.com.br/",
+   "checked_at": "2026-12-19T11:51:59Z",
+   "error": "pediu verificação/captcha (shopee.com.br)",
+   "coupons": []
+  },
+  {
+   "name": "Olympikus",
+   "aliases": [
+    "olympikus"
+   ],
+   "url": "https://www.olympikus.com.br/",
+   "checked_at": "2026-12-19T11:52:04Z",
+   "error": null,
+   "coupons": []
+  },
+  {
+   "name": "Centauro",
+   "aliases": [
+    "centauro"
+   ],
+   "url": "https://www.centauro.com.br/",
+   "checked_at": "2026-12-19T11:52:05Z",
+   "error": "HTTP 403",
+   "coupons": []
+  },
+  {
+   "name": "Netshoes",
+   "aliases": [
+    "netshoes"
+   ],
+   "url": "https://www.netshoes.com.br/",
+   "checked_at": "2026-12-19T11:52:05Z",
+   "error": "HTTP 403",
+   "coupons": [
+    {
+     "text": "BLACK40",
+     "source": "agregador",
+     "seen_at": "2026-12-18T17:04:13Z"
+    },
+    {
+     "text": "NETS20",
+     "source": "agregador",
+     "seen_at": "2026-12-18T17:04:13Z"
+    },
+    {
+     "text": "PROMONETS",
+     "source": "agregador",
+     "seen_at": "2026-12-18T17:04:13Z"
+    }
+   ]
+  },
+  {
+   "name": "Decathlon",
+   "aliases": [
+    "decathlon"
+   ],
+   "url": "https://www.decathlon.com.br/",
+   "checked_at": "2026-12-19T11:52:17Z",
+   "error": null,
+   "coupons": [
+    {
+     "text": "Equipamentos de treino com +5% OFF usando o cupom FITNESS e Frete Grátis Brasil!",
+     "source": "loja",
+     "seen_at": "2026-12-19T11:52:17Z"
+    },
+    {
+     "text": "CUPOM: CORRIDA10",
+     "source": "loja",
+     "seen_at": "2026-12-19T05:46:38Z"
+    },
+    {
+     "text": "Cupom: ESPORTE10",
+     "source": "loja",
+     "seen_at": "2026-12-19T05:46:38Z"
+    },
+    {
+     "text": "[5% OFF] Cupom: PARTNER",
+     "source": "loja",
+     "seen_at": "2026-12-18T11:08:58Z"
+    }
+   ]
+  },
+  {
+   "name": "Velocità",
+   "aliases": [
+    "velocita"
+   ],
+   "url": "https://www.velocita.com.br/",
+   "checked_at": "2026-12-19T11:52:24Z",
+   "error": null,
+   "coupons": [
+    {
+     "text": "Cupom: BF13",
+     "source": "loja",
+     "seen_at": "2026-12-19T11:52:24Z"
+    },
+    {
+     "text": "Cupom: PIX10",
+     "source": "loja",
+     "seen_at": "2026-12-18T17:01:49Z"
+    },
+    {
+     "text": "Cupom: RELAMPAGO10",
+     "source": "loja",
+     "seen_at": "2026-12-18T17:01:49Z"
+    }
+   ]
+  },
+  {
+   "name": "Authentic Feet",
+   "aliases": [
+    "authenticfeet"
+   ],
+   "url": "https://www.authenticfeet.com.br/",
+   "checked_at": "2026-12-19T11:52:30Z",
+   "error": null,
+   "coupons": []
+  },
+  {
+   "name": "Artwalk",
+   "aliases": [
+    "artwalk"
+   ],
+   "url": "https://www.artwalk.com.br/",
+   "checked_at": "2026-12-19T11:52:42Z",
+   "error": null,
+   "coupons": []
+  },
+  {
+   "name": "Zattini",
+   "aliases": [
+    "zattini"
+   ],
+   "url": "https://www.zattini.com.br/",
+   "checked_at": "2026-12-19T11:52:42Z",
+   "error": "HTTP 403",
+   "coupons": []
+  },
+  {
+   "name": "Dafiti",
+   "aliases": [
+    "dafiti"
+   ],
+   "url": "https://www.dafiti.com.br/",
+   "checked_at": "2026-12-19T11:52:48Z",
+   "error": null,
+   "coupons": []
+  },
+  {
+   "name": "C&A",
+   "aliases": [
+    "c&a",
+    "cea"
+   ],
+   "url": "https://www.cea.com.br/",
+   "checked_at": "2026-12-19T11:53:00Z",
+   "error": null,
+   "coupons": [
+    {
+     "text": "30% OFF - cupom TUDO30",
+     "source": "loja",
+     "seen_at": "2026-12-19T11:53:00Z"
+    },
+    {
+     "text": "35% OFF - cupom QUEROPROMO",
+     "source": "loja",
+     "seen_at": "2026-12-19T00:31:51Z"
+    }
+   ]
+  },
+  {
+   "name": "Hering",
+   "aliases": [
+    "hering"
+   ],
+   "url": "https://www.hering.com.br/",
+   "checked_at": "2026-12-19T11:53:11Z",
+   "error": null,
+   "coupons": [
+    {
+     "text": "EXTRA10",
+     "source": "produto",
+     "seen_at": "2026-12-18T11:05:15Z"
+    }
+   ]
+  },
+  {
+   "name": "Renner",
+   "aliases": [
+    "lojasrenner",
+    "renner"
+   ],
+   "url": "https://www.lojasrenner.com.br/",
+   "checked_at": "2026-12-19T11:53:24Z",
+   "error": null,
+   "coupons": [
+    {
+     "text": "25% OFF ACIMA DE R$ 199 COM O CUPOM: RENNERDAY",
+     "source": "loja",
+     "seen_at": "2026-12-19T11:53:24Z"
+    },
+    {
+     "text": "use o cupom: VOUDEAPP",
+     "source": "loja",
+     "seen_at": "2026-12-19T11:53:24Z"
+    }
+   ]
+  },
+  {
+   "name": "Riachuelo",
+   "aliases": [
+    "riachuelo"
+   ],
+   "url": "https://www.riachuelo.com.br/",
+   "checked_at": "2026-12-19T11:53:24Z",
+   "error": "HTTP 403",
+   "coupons": []
+  },
+  {
+   "name": "Youcom",
+   "aliases": [
+    "youcom"
+   ],
+   "url": "https://www.youcom.com.br/",
+   "checked_at": "2026-12-19T11:53:30Z",
+   "error": null,
+   "coupons": [
+    {
+     "text": "cupom: PRIMEIRA10",
+     "source": "loja",
+     "seen_at": "2026-12-19T11:53:30Z"
+    },
+    {
+     "text": "10%OFF na 1ª compra acima de R$319 no site. cupom PRIMEIRA10",
+     "source": "loja",
+     "seen_at": "2026-12-19T00:32:21Z"
+    }
+   ]
+  },
+  {
+   "name": "Reserva",
+   "aliases": [
+    "usereserva"
+   ],
+   "url": "https://www.usereserva.com/",
+   "checked_at": "2026-12-19T11:53:42Z",
+   "error": null,
+   "coupons": []
+  },
+  {
+   "name": "Chico Rei",
+   "aliases": [
+    "chicorei"
+   ],
+   "url": "https://www.chicorei.com/",
+   "checked_at": "2026-12-19T11:53:46Z",
+   "error": null,
+   "coupons": []
+  },
+  {
+   "name": "Damyller",
+   "aliases": [
+    "damyller"
+   ],
+   "url": "https://www.damyller.com.br/",
+   "checked_at": "2026-12-19T11:53:50Z",
+   "error": null,
+   "coupons": []
+  },
+  {
+   "name": "Shein",
+   "aliases": [
+    "br"
+   ],
+   "url": "https://br.shein.com/",
+   "checked_at": "2026-12-19T11:54:02Z",
+   "error": null,
+   "coupons": [
+    {
+     "text": "brugsf121515",
+     "source": "loja",
+     "seen_at": "2026-12-19T11:54:02Z"
+    },
+    {
+     "text": "first1",
+     "source": "loja",
+     "seen_at": "2026-12-19T11:54:02Z"
+    },
+    {
+     "text": "brugsf031808",
+     "source": "loja",
+     "seen_at": "2026-12-19T05:49:00Z"
+    },
+    {
+     "text": "brugsf121508",
+     "source": "loja",
+     "seen_at": "2026-12-18T11:10:40Z"
+    }
+   ]
+  },
+  {
+   "name": "Guess Brasil",
+   "aliases": [
+    "guessbrasil"
+   ],
+   "url": "https://www.guessbrasil.com.br/",
+   "checked_at": "2026-12-19T11:54:14Z",
+   "error": null,
+   "coupons": [
+    {
+     "text": "Cupom: NATAL",
+     "source": "loja",
+     "seen_at": "2026-12-19T11:54:14Z"
+    }
+   ]
+  },
+  {
+   "name": "Morena Rosa",
+   "aliases": [
+    "morenarosa"
+   ],
+   "url": "https://www.morenarosa.com.br/",
+   "checked_at": "2026-12-19T11:54:19Z",
+   "error": null,
+   "coupons": [
+    {
+     "text": "GANHE 20% OFF NA SUA 1° COMPRA USANDO O CUPOM: PRIMEIRAMR *",
+     "source": "loja",
+     "seen_at": "2026-12-19T11:54:19Z"
+    }
+   ]
+  },
+  {
+   "name": "Hugo Boss",
+   "aliases": [
+    "hugoboss"
+   ],
+   "url": "https://www.hugoboss.com.br/",
+   "checked_at": "2026-12-19T11:54:31Z",
+   "error": null,
+   "coupons": [
+    {
+     "text": "ATÉ 40% OFF + 10% COM O CUPOM ADICIONAL10 EM PRODUTOS SELECIONADOS",
+     "source": "loja",
+     "seen_at": "2026-12-19T11:54:31Z"
+    },
+    {
+     "text": "Preencha o formulário e ganhe o cupom de 10% de desconto em sua primeira compra",
+     "source": "loja",
+     "seen_at": "2026-12-19T11:54:31Z"
+    },
+    {
+     "text": "SALE - ATÉ 40% OFF + 10% COM O CUPOM ADICIONAL10 EM PRODUTOS SELECIONADOS",
+     "source": "loja",
+     "seen_at": "2026-12-19T11:54:31Z"
+    },
+    {
+     "text": "Utilize o cupom BEMVINDO na primeira compra e ganhe 10%OFF",
+     "source": "loja",
+     "seen_at": "2026-12-19T11:54:31Z"
+    }
+   ]
+  },
+  {
+   "name": "Zara",
+   "aliases": [
+    "zara"
+   ],
+   "url": "https://www.zara.com/br/",
+   "checked_at": "2026-12-19T11:54:32Z",
+   "error": "HTTP 403",
+   "coupons": []
+  },
+  {
+   "name": "amazon.com.br",
+   "aliases": [
+    "amazon"
+   ],
+   "url": "https://amazon.com.br/",
+   "checked_at": null,
+   "error": null,
+   "coupons": [
+    {
+     "text": "Faça login para resgatar. Salve o cupom R$10 : 10OFFAMAZON. Válido na sua primeira compra na Amazon Termos",
+     "source": "produto",
+     "seen_at": "2026-12-19T11:50:32Z"
+    },
+    {
+     "text": "Faça login para resgatar. Salve o cupom R$20 : CHEGUEI20. Válido na sua primeira compra na Amazon Termos",
+     "source": "produto",
+     "seen_at": "2026-12-19T11:50:32Z"
+    }
+   ]
+  },
+  {
+   "name": "lojamirante.com.br",
+   "aliases": [
+    "lojamirante"
+   ],
+   "url": "https://lojamirante.com.br/",
+   "checked_at": null,
+   "error": null,
+   "coupons": [
+    {
+     "text": "com o cupom NATALMIRANTE",
+     "source": "produto",
+     "seen_at": "2026-12-19T11:48:45Z"
+    }
+   ]
+  },
+  {
+   "name": "saintgermainbrand.com.br",
+   "aliases": [
+    "saintgermainbrand"
+   ],
+   "url": "https://saintgermainbrand.com.br/",
+   "checked_at": null,
+   "error": null,
+   "coupons": [
+    {
+     "text": "0ae860acb7",
+     "source": "produto",
+     "seen_at": "2026-12-19T11:50:15Z"
+    },
+    {
+     "text": "0eab048700",
+     "source": "produto",
+     "seen_at": "2026-12-19T11:50:15Z"
+    },
+    {
+     "text": "14a6fe84e7",
+     "source": "produto",
+     "seen_at": "2026-12-19T11:50:15Z"
+    },
+    {
+     "text": "cd767b545d",
+     "source": "produto",
+     "seen_at": "2026-12-19T11:50:15Z"
+    }
+   ]
+  }
+ ]
+}
