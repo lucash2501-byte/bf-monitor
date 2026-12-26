@@ -1,0 +1,406 @@
+{
+ "generated_at": "2026-12-26T15:28:04Z",
+ "stores": [
+  {
+   "name": "Mercado Livre",
+   "aliases": [
+    "meli",
+    "mercadolivre",
+    "ml"
+   ],
+   "url": "https://www.mercadolivre.com.br/",
+   "checked_at": "2026-12-26T15:17:20Z",
+   "error": null,
+   "coupons": [
+    {
+     "text": "MELICUPONOMIA",
+     "source": "agregador",
+     "seen_at": "2026-12-26T15:19:54Z"
+    }
+   ]
+  },
+  {
+   "name": "Shopee",
+   "aliases": [
+    "shopee"
+   ],
+   "url": "https://shopee.com.br/",
+   "checked_at": "2026-12-26T15:17:25Z",
+   "error": "pediu verificação/captcha (shopee.com.br)",
+   "coupons": []
+  },
+  {
+   "name": "Olympikus",
+   "aliases": [
+    "olympikus"
+   ],
+   "url": "https://www.olympikus.com.br/",
+   "checked_at": "2026-12-26T15:17:31Z",
+   "error": null,
+   "coupons": []
+  },
+  {
+   "name": "Centauro",
+   "aliases": [
+    "centauro"
+   ],
+   "url": "https://www.centauro.com.br/",
+   "checked_at": "2026-12-26T15:17:32Z",
+   "error": "HTTP 403",
+   "coupons": []
+  },
+  {
+   "name": "Netshoes",
+   "aliases": [
+    "netshoes"
+   ],
+   "url": "https://www.netshoes.com.br/",
+   "checked_at": "2026-12-26T15:17:32Z",
+   "error": "HTTP 403",
+   "coupons": [
+    {
+     "text": "BLACK40",
+     "source": "agregador",
+     "seen_at": "2026-12-25T21:39:58Z"
+    },
+    {
+     "text": "NETS20",
+     "source": "agregador",
+     "seen_at": "2026-12-25T21:39:58Z"
+    },
+    {
+     "text": "PROMONETS",
+     "source": "agregador",
+     "seen_at": "2026-12-25T21:39:58Z"
+    }
+   ]
+  },
+  {
+   "name": "Decathlon",
+   "aliases": [
+    "decathlon"
+   ],
+   "url": "https://www.decathlon.com.br/",
+   "checked_at": "2026-12-26T15:17:44Z",
+   "error": null,
+   "coupons": [
+    {
+     "text": "[5% OFF] Cupom: PARTNER",
+     "source": "loja",
+     "seen_at": "2026-12-26T08:32:18Z"
+    },
+    {
+     "text": "CUPOM: CORRIDA10",
+     "source": "loja",
+     "seen_at": "2026-12-26T01:47:34Z"
+    }
+   ]
+  },
+  {
+   "name": "Velocità",
+   "aliases": [
+    "velocita"
+   ],
+   "url": "https://www.velocita.com.br/",
+   "checked_at": "2026-12-26T15:17:49Z",
+   "error": null,
+   "coupons": [
+    {
+     "text": "Cupom: BF13",
+     "source": "loja",
+     "seen_at": "2026-12-26T15:17:49Z"
+    },
+    {
+     "text": "Cupom: PIX10",
+     "source": "loja",
+     "seen_at": "2026-12-25T21:37:37Z"
+    },
+    {
+     "text": "Cupom: RELAMPAGO10",
+     "source": "loja",
+     "seen_at": "2026-12-25T21:37:37Z"
+    }
+   ]
+  },
+  {
+   "name": "Authentic Feet",
+   "aliases": [
+    "authenticfeet"
+   ],
+   "url": "https://www.authenticfeet.com.br/",
+   "checked_at": "2026-12-26T15:17:54Z",
+   "error": null,
+   "coupons": []
+  },
+  {
+   "name": "Artwalk",
+   "aliases": [
+    "artwalk"
+   ],
+   "url": "https://www.artwalk.com.br/",
+   "checked_at": "2026-12-26T15:18:06Z",
+   "error": null,
+   "coupons": []
+  },
+  {
+   "name": "Zattini",
+   "aliases": [
+    "zattini"
+   ],
+   "url": "https://www.zattini.com.br/",
+   "checked_at": "2026-12-26T15:18:06Z",
+   "error": "HTTP 403",
+   "coupons": []
+  },
+  {
+   "name": "Dafiti",
+   "aliases": [
+    "dafiti"
+   ],
+   "url": "https://www.dafiti.com.br/",
+   "checked_at": "2026-12-26T15:18:16Z",
+   "error": null,
+   "coupons": []
+  },
+  {
+   "name": "C&A",
+   "aliases": [
+    "c&a",
+    "cea"
+   ],
+   "url": "https://www.cea.com.br/",
+   "checked_at": "2026-12-26T15:18:27Z",
+   "error": null,
+   "coupons": []
+  },
+  {
+   "name": "Hering",
+   "aliases": [
+    "hering"
+   ],
+   "url": "https://www.hering.com.br/",
+   "checked_at": "2026-12-26T15:18:39Z",
+   "error": null,
+   "coupons": [
+    {
+     "text": "EXTRA10 — CUPOM:",
+     "source": "loja",
+     "seen_at": "2026-12-26T15:18:39Z"
+    }
+   ]
+  },
+  {
+   "name": "Renner",
+   "aliases": [
+    "lojasrenner",
+    "renner"
+   ],
+   "url": "https://www.lojasrenner.com.br/",
+   "checked_at": "2026-12-26T15:18:51Z",
+   "error": null,
+   "coupons": [
+    {
+     "text": "use o cupom: VOUDEAPP",
+     "source": "loja",
+     "seen_at": "2026-12-26T15:18:51Z"
+    }
+   ]
+  },
+  {
+   "name": "Riachuelo",
+   "aliases": [
+    "riachuelo"
+   ],
+   "url": "https://www.riachuelo.com.br/",
+   "checked_at": "2026-12-26T15:18:51Z",
+   "error": "HTTP 403",
+   "coupons": []
+  },
+  {
+   "name": "Youcom",
+   "aliases": [
+    "youcom"
+   ],
+   "url": "https://www.youcom.com.br/",
+   "checked_at": "2026-12-26T15:18:52Z",
+   "error": "HTTP 403",
+   "coupons": []
+  },
+  {
+   "name": "Reserva",
+   "aliases": [
+    "usereserva"
+   ],
+   "url": "https://www.usereserva.com/",
+   "checked_at": "2026-12-26T15:19:04Z",
+   "error": null,
+   "coupons": []
+  },
+  {
+   "name": "Chico Rei",
+   "aliases": [
+    "chicorei"
+   ],
+   "url": "https://www.chicorei.com/",
+   "checked_at": "2026-12-26T15:19:08Z",
+   "error": null,
+   "coupons": []
+  },
+  {
+   "name": "Damyller",
+   "aliases": [
+    "damyller"
+   ],
+   "url": "https://www.damyller.com.br/",
+   "checked_at": "2026-12-26T15:19:12Z",
+   "error": null,
+   "coupons": []
+  },
+  {
+   "name": "Shein",
+   "aliases": [
+    "br"
+   ],
+   "url": "https://br.shein.com/",
+   "checked_at": "2026-12-26T15:19:24Z",
+   "error": null,
+   "coupons": [
+    {
+     "text": "brugsf031808",
+     "source": "loja",
+     "seen_at": "2026-12-26T15:19:24Z"
+    },
+    {
+     "text": "first1",
+     "source": "loja",
+     "seen_at": "2026-12-26T15:19:24Z"
+    },
+    {
+     "text": "brugsf121508",
+     "source": "loja",
+     "seen_at": "2026-12-26T01:49:13Z"
+    }
+   ]
+  },
+  {
+   "name": "Guess Brasil",
+   "aliases": [
+    "guessbrasil"
+   ],
+   "url": "https://www.guessbrasil.com.br/",
+   "checked_at": "2026-12-26T15:19:36Z",
+   "error": null,
+   "coupons": [
+    {
+     "text": "Cupom: NATAL",
+     "source": "loja",
+     "seen_at": "2026-12-26T01:49:25Z"
+    }
+   ]
+  },
+  {
+   "name": "Morena Rosa",
+   "aliases": [
+    "morenarosa"
+   ],
+   "url": "https://www.morenarosa.com.br/",
+   "checked_at": "2026-12-26T15:19:41Z",
+   "error": null,
+   "coupons": [
+    {
+     "text": "GANHE 20% OFF NA SUA 1° COMPRA USANDO O CUPOM: PRIMEIRAMR *",
+     "source": "loja",
+     "seen_at": "2026-12-26T15:19:41Z"
+    }
+   ]
+  },
+  {
+   "name": "Hugo Boss",
+   "aliases": [
+    "hugoboss"
+   ],
+   "url": "https://www.hugoboss.com.br/",
+   "checked_at": "2026-12-26T15:19:45Z",
+   "error": null,
+   "coupons": [
+    {
+     "text": "ATÉ 40% OFF + 10% COM O CUPOM ADICIONAL10 EM PRODUTOS SELECIONADOS",
+     "source": "loja",
+     "seen_at": "2026-12-26T15:19:45Z"
+    },
+    {
+     "text": "Preencha o formulário e ganhe o cupom de 10% de desconto em sua primeira compra",
+     "source": "loja",
+     "seen_at": "2026-12-26T15:19:45Z"
+    },
+    {
+     "text": "SALE - ATÉ 40% OFF + 10% COM O CUPOM ADICIONAL10 EM PRODUTOS SELECIONADOS",
+     "source": "loja",
+     "seen_at": "2026-12-26T15:19:45Z"
+    },
+    {
+     "text": "Utilize o cupom BEMVINDO na primeira compra e ganhe 10%OFF",
+     "source": "loja",
+     "seen_at": "2026-12-26T01:49:42Z"
+    }
+   ]
+  },
+  {
+   "name": "Zara",
+   "aliases": [
+    "zara"
+   ],
+   "url": "https://www.zara.com/br/",
+   "checked_at": "2026-12-26T15:19:45Z",
+   "error": "HTTP 403",
+   "coupons": []
+  },
+  {
+   "name": "lojamirante.com.br",
+   "aliases": [
+    "lojamirante"
+   ],
+   "url": "https://lojamirante.com.br/",
+   "checked_at": null,
+   "error": null,
+   "coupons": [
+    {
+     "text": "com o cupom NATALMIRANTE",
+     "source": "produto",
+     "seen_at": "2026-12-26T01:43:56Z"
+    }
+   ]
+  },
+  {
+   "name": "saintgermainbrand.com.br",
+   "aliases": [
+    "saintgermainbrand"
+   ],
+   "url": "https://saintgermainbrand.com.br/",
+   "checked_at": null,
+   "error": null,
+   "coupons": [
+    {
+     "text": "0ae860acb7",
+     "source": "produto",
+     "seen_at": "2026-12-26T15:15:54Z"
+    },
+    {
+     "text": "0eab048700",
+     "source": "produto",
+     "seen_at": "2026-12-26T15:15:54Z"
+    },
+    {
+     "text": "14a6fe84e7",
+     "source": "produto",
+     "seen_at": "2026-12-26T15:15:54Z"
+    },
+    {
+     "text": "cd767b545d",
+     "source": "produto",
+     "seen_at": "2026-12-26T15:15:54Z"
+    }
+   ]
+  }
+ ]
+}
